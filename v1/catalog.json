@@ -1,0 +1,154 @@
+[
+  {
+    "category": "Rain",
+    "tracks": [
+      "Window mist",
+      "Canvas tent",
+      "Summer shower",
+      "Tin roof",
+      "Porch drizzle",
+      "Under leaves",
+      "Courtyard rain",
+      "Glass ceiling",
+      "After the storm",
+      "Midnight downpour",
+      "Street puddles",
+      "Monsoon"
+    ],
+    "size": 2317151,
+    "sha256": "b002a3070c8da4ee9404fdbe1072eb23f41a2af531680856c2b99af3c298ef65"
+  },
+  {
+    "category": "Shore",
+    "tracks": [
+      "Distant surf",
+      "Shallow bay",
+      "Shell beach",
+      "Blue lagoon",
+      "Quiet harbor",
+      "High tide",
+      "Rock pools",
+      "Foam trails",
+      "Open sea",
+      "Sandy inlet",
+      "Moonlit waves",
+      "Atlantic swell"
+    ],
+    "size": 2245183,
+    "sha256": "aa24113dc075c0dd2e46cfcb4e5b9812f425ad7d2470e25b2fd2bd2033bc8110"
+  },
+  {
+    "category": "Noise",
+    "tracks": [
+      "Velvet bass",
+      "Cocoa noise",
+      "Warm blanket",
+      "Low hush",
+      "Smoky pink",
+      "Soft static",
+      "Silk noise",
+      "Grey veil",
+      "Cloud wash",
+      "Paper white",
+      "Bright air",
+      "Snow hiss"
+    ],
+    "size": 2296086,
+    "sha256": "460882e393f90d9e82d738d9d6c9e12666c58f219b80e445537b78ffbcc9ab78"
+  },
+  {
+    "category": "Air",
+    "tracks": [
+      "Canyon breeze",
+      "Valley gusts",
+      "Dune wind",
+      "Autumn trees",
+      "Frosted lake",
+      "Night meadow",
+      "Soft blizzard",
+      "Bamboo grove",
+      "Pine ridge",
+      "Hilltop",
+      "Winter orchard",
+      "High clouds"
+    ],
+    "size": 2282755,
+    "sha256": "56c515965764220ef7bc51d64555557447ec69740b8a6612bbb65dea73094eda"
+  },
+  {
+    "category": "Machines",
+    "tracks": [
+      "Desk fan",
+      "Cabin hum",
+      "Ocean liner",
+      "Night bus",
+      "Tower fan",
+      "Air purifier",
+      "Slow propeller",
+      "Car ride",
+      "Ceiling fan",
+      "Turbine",
+      "Engine room",
+      "Ventilation"
+    ],
+    "size": 2276810,
+    "sha256": "d2516336448ba790880ccc2b824e1fd860b4e5806bd77ea018dc2ca1607b1401"
+  },
+  {
+    "category": "Water",
+    "tracks": [
+      "Cave drops",
+      "Bamboo spout",
+      "Garden pond",
+      "Spring thaw",
+      "Cool fountain",
+      "Pebble brook",
+      "Little stream",
+      "Forest creek",
+      "Stone basin",
+      "Rain barrel",
+      "Mountain spring",
+      "Bubble bath"
+    ],
+    "size": 2283382,
+    "sha256": "07040e7aed71066297e97e96002b688a64db1ea332ad9f91642da80223ad600d"
+  },
+  {
+    "category": "Keys",
+    "tracks": [
+      "Amber light",
+      "Last page",
+      "Lilac sky",
+      "First star",
+      "Drowsy waltz",
+      "Paper boats",
+      "Small hours",
+      "Quiet steps",
+      "Buttercup",
+      "Silver thread",
+      "Blue velvet",
+      "Home again"
+    ],
+    "size": 639057,
+    "sha256": "e9de6438d903a72f5510972fe03c07c29665387784fc076fffd749d87f92ca26"
+  },
+  {
+    "category": "Dreams",
+    "tracks": [
+      "Northern glow",
+      "Deep orbit",
+      "Linen clouds",
+      "Halo",
+      "Drifting ice",
+      "Dawn chorus",
+      "Rose quartz",
+      "Violet dusk",
+      "Still garden",
+      "Night lantern",
+      "Star field",
+      "Solstice"
+    ],
+    "size": 673760,
+    "sha256": "c05f51d177a9e071fe6eeec64953350400ba1f762df63117805f64df9130d9b5"
+  }
+]
