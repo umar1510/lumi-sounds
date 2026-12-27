@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "packs": [
     {
       "category": "Rain",
@@ -20,7 +20,8 @@
       "size": 2317151,
       "sha256": "b002a3070c8da4ee9404fdbe1072eb23f41a2af531680856c2b99af3c298ef65",
       "file": "rain.zip",
-      "firstId": 12
+      "firstId": 12,
+      "retired": true
     },
     {
       "category": "Shore",
@@ -41,7 +42,8 @@
       "size": 2245183,
       "sha256": "aa24113dc075c0dd2e46cfcb4e5b9812f425ad7d2470e25b2fd2bd2033bc8110",
       "file": "shore.zip",
-      "firstId": 24
+      "firstId": 24,
+      "retired": true
     },
     {
       "category": "Noise",
@@ -62,7 +64,8 @@
       "size": 2296086,
       "sha256": "460882e393f90d9e82d738d9d6c9e12666c58f219b80e445537b78ffbcc9ab78",
       "file": "noise.zip",
-      "firstId": 36
+      "firstId": 36,
+      "retired": true
     },
     {
       "category": "Air",
@@ -83,7 +86,8 @@
       "size": 2282755,
       "sha256": "56c515965764220ef7bc51d64555557447ec69740b8a6612bbb65dea73094eda",
       "file": "air.zip",
-      "firstId": 48
+      "firstId": 48,
+      "retired": true
     },
     {
       "category": "Machines",
@@ -104,7 +108,8 @@
       "size": 2276810,
       "sha256": "d2516336448ba790880ccc2b824e1fd860b4e5806bd77ea018dc2ca1607b1401",
       "file": "machines.zip",
-      "firstId": 60
+      "firstId": 60,
+      "retired": true
     },
     {
       "category": "Water",
@@ -125,7 +130,8 @@
       "size": 2283382,
       "sha256": "07040e7aed71066297e97e96002b688a64db1ea332ad9f91642da80223ad600d",
       "file": "water.zip",
-      "firstId": 72
+      "firstId": 72,
+      "retired": true
     },
     {
       "category": "Keys",
@@ -168,6 +174,332 @@
       "sha256": "c05f51d177a9e071fe6eeec64953350400ba1f762df63117805f64df9130d9b5",
       "file": "dreams.zip",
       "firstId": 96
+    },
+    {
+      "category": "Rainfall",
+      "tracks": [
+        "Rain on tin",
+        "In a tent",
+        "Parked car",
+        "At the window",
+        "Rain on leaves",
+        "Heavy downpour",
+        "Under an umbrella",
+        "Light hail",
+        "Running gutter",
+        "Greenhouse rain"
+      ],
+      "size": 11138891,
+      "sha256": "79ac3eb0793fd7df4e1c734140dfd2bae15e8ac1b06cbb06faeb810216f3ecf1",
+      "file": "rainfall.zip",
+      "firstId": 108
+    },
+    {
+      "category": "Storms",
+      "tracks": [
+        "Far thunder",
+        "Porch storm",
+        "Thunder over the lake",
+        "Storm on glass",
+        "Storm in the forest",
+        "Storm at sea",
+        "Hut in a gale",
+        "Snowstorm window",
+        "Morning thunder",
+        "Hailstorm"
+      ],
+      "size": 10221881,
+      "sha256": "f3ff8371e825044ded95c53fb3858c2e85654ff66209ad55021f4029f6014d34",
+      "file": "storms.zip",
+      "firstId": 118
+    },
+    {
+      "category": "Seaside",
+      "tracks": [
+        "Rolling surf",
+        "Pebble beach",
+        "Sea cave",
+        "Singing masts",
+        "Lapping water",
+        "Rocky cove",
+        "Creaking dock",
+        "Under the pier",
+        "Waves below a cliff",
+        "Gulls and foghorn"
+      ],
+      "size": 10341164,
+      "sha256": "b0c72784636805dbb9489e004ae9ed04f19b348e82173228a2a6d09ae5af7a75",
+      "file": "seaside.zip",
+      "firstId": 128
+    },
+    {
+      "category": "Wild wind",
+      "tracks": [
+        "Howling wind",
+        "Wheat field",
+        "Treetops",
+        "Snowy wind",
+        "Desert wind",
+        "Humming wires",
+        "Swaying bamboo",
+        "Mountain pass",
+        "Wind flute",
+        "Squeaking branch"
+      ],
+      "size": 10883517,
+      "sha256": "0788542f3e1eea8c7ab036586542665b5513b09b43cd1d10ac70931a4f5e3f05",
+      "file": "wild-wind.zip",
+      "firstId": 138
+    },
+    {
+      "category": "Flowing water",
+      "tracks": [
+        "Mountain brook",
+        "Waterfall",
+        "Garden fountain",
+        "Cave drips",
+        "Wide river",
+        "Thawing stream",
+        "Water wheel",
+        "River weir",
+        "Under the ice",
+        "Below the river"
+      ],
+      "size": 11936461,
+      "sha256": "cdc2a321381a9a4b263f8e8f74708f4e84bb1e301afd8c0d30fce91201e73795",
+      "file": "flowing-water.zip",
+      "firstId": 148
+    },
+    {
+      "category": "At home",
+      "tracks": [
+        "Purring cat",
+        "Old clocks",
+        "Dishwasher",
+        "Floor fan",
+        "Kettle",
+        "Shower next door",
+        "Fridge hum",
+        "Washing machine",
+        "Sewing machine",
+        "Water heater"
+      ],
+      "size": 10468020,
+      "sha256": "ef7e72453fbaa38c080666a636870cdc141137b0ed4641a89c9b27df7c5e0e58",
+      "file": "at-home.zip",
+      "firstId": 158
+    },
+    {
+      "category": "Journeys",
+      "tracks": [
+        "Night train",
+        "Motorway car",
+        "Car in the snow",
+        "Ferry crossing",
+        "Bus ride",
+        "Sailing boat",
+        "Underground",
+        "Rowing boat",
+        "Funicular",
+        "Train carriage"
+      ],
+      "size": 11243908,
+      "sha256": "89f0e8fe20659302399ce1461071d432de74abac972ddc76a40d478099bee2e7",
+      "file": "journeys.zip",
+      "firstId": 168
+    },
+    {
+      "category": "Night animals",
+      "tracks": [
+        "Tree frogs",
+        "Frog pond",
+        "Summer crickets",
+        "Owls",
+        "Cicadas",
+        "Nightingale",
+        "Rainforest night",
+        "Nightjar",
+        "Grasshoppers",
+        "Loons on the lake"
+      ],
+      "size": 11399170,
+      "sha256": "6eed83352f2b14aaf3dc148098f16f84ee9b671d15e0bf7627ef9f4b65912600",
+      "file": "night-animals.zip",
+      "firstId": 178
+    },
+    {
+      "category": "Countryside",
+      "tracks": [
+        "Fireplace",
+        "Sheep bells",
+        "Morning birds",
+        "Glass wind chimes",
+        "Beehive",
+        "Cowbells",
+        "Cuckoo",
+        "Summer meadow",
+        "Rain on the barn",
+        "Grazing cattle"
+      ],
+      "size": 11003957,
+      "sha256": "4bca62299f537517f869f6f0dce71f614ad0535ed296ef1a65cc1e0b3cb784fd",
+      "file": "countryside.zip",
+      "firstId": 188
+    },
+    {
+      "category": "Places",
+      "tracks": [
+        "Library garden",
+        "Noon bells",
+        "Night street",
+        "Station hall",
+        "Museum hall",
+        "Swimming pool",
+        "Office at night",
+        "Quiet park",
+        "Old attic",
+        "Far bells"
+      ],
+      "size": 10185891,
+      "sha256": "9cee67e06d6251b744ff68e9c7b5cd1aa757026249146d9eebbeafdf6d6c5d71",
+      "file": "places.zip",
+      "firstId": 198
+    },
+    {
+      "category": "Pure noise",
+      "tracks": [
+        "Breathing noise",
+        "Bright white noise",
+        "Deep brown noise",
+        "Drifting air",
+        "Gentle pulses",
+        "Green noise",
+        "Low rumble",
+        "Slow heartbeat",
+        "Soft pink noise",
+        "Warm hum"
+      ],
+      "size": 7652007,
+      "sha256": "ed6f315b7b8a0f2da4e36f1470f69f677fe05bb50eea49d1b82a36f5086ff78e",
+      "file": "pure-noise.zip",
+      "firstId": 208
+    },
+    {
+      "category": "Bowls and bells",
+      "tracks": [
+        "Deep gong",
+        "Gamelan",
+        "Glass bells",
+        "Hand bells",
+        "Rubbed bowl",
+        "Singing bowls",
+        "Slow chimes",
+        "Temple bell",
+        "Tiny bells",
+        "Wooden chimes"
+      ],
+      "size": 4779548,
+      "sha256": "2806f0000724e24fd17b7b0adbf69de6bb613f96a97b1de63ff9b27aa365392f",
+      "file": "bowls-and-bells.zip",
+      "firstId": 218
+    },
+    {
+      "category": "Lullabies",
+      "tracks": [
+        "Celesta",
+        "Glass harmonica",
+        "Lullaby bells",
+        "Marimba",
+        "Music box",
+        "Ocarina",
+        "Old music box",
+        "Small organ",
+        "Thumb piano",
+        "Toy piano"
+      ],
+      "size": 6868661,
+      "sha256": "4f7389825a7c91659188a783f1e79713c18b86d599b51cf1a1826ba1f7227402",
+      "file": "lullabies.zip",
+      "firstId": 228
+    },
+    {
+      "category": "Strings",
+      "tracks": [
+        "Slow harp",
+        "Flowing harp",
+        "Fireside guitar",
+        "Lone guitar",
+        "Garden koto",
+        "Rippling koto",
+        "Slow cello",
+        "High violins",
+        "Hammered dulcimer",
+        "Tanpura drone"
+      ],
+      "size": 6931659,
+      "sha256": "144b9b4966c937fc5fe92bd04b26e6e804ac44ecd2627995ca2bdca393320cc8",
+      "file": "strings.zip",
+      "firstId": 238
+    }
+  ],
+  "core": [
+    {
+      "category": "Included",
+      "tracks": [
+        "Felt piano",
+        "Lullaby",
+        "Slow strings",
+        "Soft rain",
+        "Brown noise",
+        "Mountain wind",
+        "Train tracks",
+        "Fire crackle",
+        "Night chimes",
+        "Crickets",
+        "Water drops",
+        "Birdsong"
+      ],
+      "size": 8871110,
+      "sha256": "34b508c4da1e8422a814c32d80f6e836d1c9601f022208b141a975db3db8df83",
+      "file": "included.zip",
+      "firstId": 0
+    },
+    {
+      "category": "Moon Garden",
+      "tracks": [
+        "Orchard leaves",
+        "Firefly calls",
+        "Velvet kalimba"
+      ],
+      "size": 848445,
+      "sha256": "8319fd27149437c4b9860e8cc72362c1dc8151c01e5a16d227dbdd3a9bd16162",
+      "file": "moon-garden.zip",
+      "firstId": 108
+    },
+    {
+      "category": "Aurora Bay",
+      "tracks": [
+        "Quiet inlet",
+        "Bowed glass",
+        "Aurora drift"
+      ],
+      "size": 544836,
+      "sha256": "87b55546e04854e2db63ee3719f80f277cfbfd158c17a8fcd9a41d88879ae50b",
+      "file": "aurora-bay.zip",
+      "firstId": 111
+    },
+    {
+      "category": "Alarm",
+      "tracks": [
+        "Night chimes",
+        "Birdsong",
+        "Felt piano",
+        "Water drops"
+      ],
+      "size": 530045,
+      "sha256": "c769f0647ace1cb482f4c9e17bb7114440c8b63099c8a6f841dd12c58b08bed6",
+      "file": "alarm.zip",
+      "firstId": 0
     }
   ]
 }
